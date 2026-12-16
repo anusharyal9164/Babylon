@@ -1,0 +1,17 @@
+/*
+ * Intro to Web Dev Anush Aryal
+ *
+ * STYLING OVERVIEW
+ * ---------------------------------------------------------
+ * The canvas is where BabylonJS draws the 3D scene.
+ * These rules make the canvas fill the browser window
+ * and prevent touch gestures from interfering with
+ * camera controls on mobile devices.
+ * ---------------------------------------------------------
+ */
+
+ #renderCanvas {        /* Select the canvas element using its ID */
+    width: 100%;        /* Make the canvas span the full browser width */
+    height: 100vh;      /* Make the canvas fill the entire viewport height */
+    touch-action: none; /* Disables touch scrolling on the canvas */
+}

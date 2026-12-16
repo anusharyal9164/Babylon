@@ -1,0 +1,45 @@
+<!-- Intro to Web Dev -->
+<!-- Anush Aryal           -->
+<!--                  -->
+<!DOCTYPE html>  <!-- Tells the browser this document uses the HTML5 standard -->
+<html>           <!-- Root element that contains the entire web page -->
+
+<head>           <!-- Contains metadata and links to external resources -->
+    <title>Babylon.js GLB Loader</title>     <!-- Text displayed in the browser tab -->
+    <link rel="stylesheet" href="BabylonJS_glb.css"> <!-- Loads the external CSS stylesheet -->
+</head>
+
+<!-- Contains all visible content displayed on the page -->
+<body>    
+    <h1>Anush Aryal BabylonJS glb Loader</h1>
+
+    <!-- Simple headline with a red line for host/client role -->
+    <h2 id="roleHeadline" 
+    style="border-bottom: 
+    2px solid red; 
+    padding-bottom: 5px; 
+    margin-bottom: 15px;"></h2>
+
+    <!-- How many people are connected (host + spectators) -->
+    <p id="viewerCount">Viewers: 0</p>
+
+    <!-- Host-only controls: choose a GLB model stored on the server -->
+    <div id="hostControls" style="display: none;">
+        <select id="modelSelect"></select>
+        <button id="loadButton">Load Model</button>
+        <button id="clearButton">Clear Screen</button>
+        or upload your own:
+        <input type="file" id="glbFileInput" accept=".glb">
+    </div>
+    <!-- Every user controls their own camera -->
+    <p>Camera: left-drag to rotate, mouse wheel to zoom, right-drag (or Ctrl + left-drag) to pan.</p>
+    <p id="statusMessage"></p>
+    <canvas id="renderCanvas"></canvas>     <!-- Canvas where BabylonJS renders the 3D scene -->
+
+    <!-- Loads the BabylonJS core engine library -->
+    <script src="https://cdn.babylonjs.com/babylon.js"></script>
+    <!-- Loads BabylonJS file loaders including support for GLB files -->
+    <script src="https://cdn.babylonjs.com/loaders/babylonjs.loaders.min.js"></script>
+    <script src="BabylonJS_glb.js"></script>  <!-- Loads the application's JavaScript code -->
+</body>
+</html>
